@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>داشبورد HSE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- RIGHT SIDEBAR -->
+    <aside class="sidebar" aria-label="منوی اصلی">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand__mark">HSE</div>
+          <div class="brand__txt">
+            <div class="brand__title">داشبورد مدیریتی</div>
+            <div class="brand__sub">بدون وابستگی اینترنت | قابل دیپلوی</div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <!-- Finance -->
+        <div class="nav-group">
+          <button class="nav-parent" type="button" data-toggle="menu-finance">
+            <span class="nav-parent__label">مالی</span>
+            <span class="nav-parent__chev">▾</span>
+          </button>
+          <div class="nav-sub" id="menu-finance">
+            <button class="nav-item" type="button" data-page="finance">نمایش نمونه مالی</button>
+          </div>
+        </div>
+
+        <!-- Warehouse -->
+        <div class="nav-group">
+          <button class="nav-parent" type="button" data-toggle="menu-warehouse">
+            <span class="nav-parent__label">انبار</span>
+            <span class="nav-parent__chev">▾</span>
+          </button>
+          <div class="nav-sub" id="menu-warehouse">
+            <button class="nav-item" type="button" data-page="warehouse">نمایش نمونه انبار</button>
+          </div>
+        </div>
+
+        <!-- HSE -->
+        <div class="nav-group open">
+          <button class="nav-parent active" type="button" data-toggle="menu-hse">
+            <span class="nav-parent__label">ایمنی و بهداشت</span>
+            <span class="nav-parent__chev">▾</span>
+          </button>
+
+          <div class="nav-sub open" id="menu-hse">
+            <button class="nav-item" type="button" data-page="hse-basic">اطلاعات پایه</button>
+
+            <button class="nav-item has-children" type="button" data-toggle="menu-hse-list">
+              <span>فهرست</span>
+              <span class="mini-chev">▾</span>
+            </button>
+
+            <div class="nav-sub2" id="menu-hse-list">
+              <!-- Permit -->
+              <button class="nav-item has-children" type="button" data-toggle="menu-permit">
+                <span>درخواست صدور پرمیت</span>
+                <span class="mini-chev">▾</span>
+              </button>
+              <div class="nav-sub3" id="menu-permit">
+                <button class="nav-item" type="button" data-page="permit-create">ثبت درخواست صدور پرمیت</button>
+                <button class="nav-item" type="button" data-page="permit-list">مشاهده درخواست ها</button>
+              </div>
+
+              <!-- Stop Work -->
+              <button class="nav-item has-children" type="button" data-toggle="menu-stopwork">
+                <span>توقف کار</span>
+                <span class="mini-chev">▾</span>
+              </button>
+              <div class="nav-sub3" id="menu-stopwork">
+                <button class="nav-item" type="button" data-page="stopwork-create">توقف کار</button>
+                <button class="nav-item" type="button" data-page="stopwork-list">مشاهده کار های متوقف شده</button>
+              </div>
+
+              <!-- Reports -->
+              <button class="nav-item has-children" type="button" data-toggle="menu-reports">
+                <span>گزارشات</span>
+                <span class="mini-chev">▾</span>
+              </button>
+              <div class="nav-sub3" id="menu-reports">
+                <button class="nav-item" type="button" data-page="report-create">ثبت گزارش جدید</button>
+                <button class="nav-item" type="button" data-page="report-list">مشاهده گزارشات</button>
+              </div>
+
+              <!-- Warning -->
+              <button class="nav-item has-children" type="button" data-toggle="menu-warning">
+                <span>اخطار به پرسنل</span>
+                <span class="mini-chev">▾</span>
+              </button>
+              <div class="nav-sub3" id="menu-warning">
+                <button class="nav-item" type="button" data-page="warning-create">ثبت اخطار جدید</button>
+                <button class="nav-item" type="button" data-page="warning-list">مشاهده تمام اخطار ها</button>
+              </div>
+
+              <!-- Checklists -->
+              <button class="nav-item has-children" type="button" data-toggle="menu-checklist">
+                <span>چک لیست های ایمنی</span>
+                <span class="mini-chev">▾</span>
+              </button>
+              <div class="nav-sub3" id="menu-checklist">
+                <button class="nav-item has-children" type="button" data-toggle="menu-checklist-new">
+                  <span>تکمیل چکلیست جدید</span>
+                  <span class="mini-chev">▾</span>
+                </button>
+                <div class="nav-sub4" id="menu-checklist-new">
+                  <button class="nav-item" type="button" data-page="checklift">بالابر</button>
+                  <button class="nav-item" type="button" data-page="checkpanel">تابلو برق</button>
+                </div>
+
+                <button class="nav-item" type="button" data-page="checklist-list">مشاهده چکلیست ها</button>
+              </div>
+
+              <!-- NCR -->
+              <button class="nav-item has-children" type="button" data-toggle="menu-ncr">
+                <span>عدم انطباق ها</span>
+                <span class="mini-chev">▾</span>
+              </button>
+              <div class="nav-sub3" id="menu-ncr">
+                <button class="nav-item" type="button" data-page="ncr-create">ثبت عدم انطباق جدید</button>
+                <button class="nav-item" type="button" data-page="ncr-list">مشاهده عدم انطباق ها</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="hint">
+          UI فقط نمایشی است (بدون منطق ذخیره‌سازی). مناسب ارائه و توسعه بعدی.
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <section class="main">
+      <header class="topbar">
+        <div class="topbar-right">
+          <div class="page-title" id="page-title">اطلاعات پایه</div>
+          <div class="breadcrumb" id="breadcrumb">خانه / ایمنی و بهداشت / اطلاعات پایه</div>
+        </div>
+
+        <div class="topbar-left">
+          <div class="pill">
+            <div class="pill__t">شرکت</div>
+            <div class="pill__v">کلور</div>
+          </div>
+          <div class="pill">
+            <div class="pill__t">کاربر</div>
+            <div class="pill__v">امیر</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <div id="display-area" class="display"></div>
+      </main>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
